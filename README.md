@@ -227,7 +227,7 @@ For questions or suggestions, feel free to reach out to:
 
 - **Name**: *Mahmoud Abdulhamid*
 - **Email**: *mahmoudabdulhamid22@gmail.com*
-- **GitHub**: [https://github.com/your_username](https://github.com/0Xuser100)
+- **GitHub**: [https://github.com/your_username](https://github.com/mahmoud-abdelhamid-ai)
 - **LinkedIn**: [(https://www.linkedin.com/in/yourprofile/)](https://www.linkedin.com/in/mahmoud-abdulhamid-052244230/)
 
 ---
